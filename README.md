@@ -1,4 +1,4 @@
-# Ex.06 Complex Problem: Restaurant Website
+# Ex.05 Complex Problem: Restaurant Website
 ## Date:30/11/2026
 
 ## AIM:
@@ -33,6 +33,7 @@ res.html-menu
 <html>
     <head>
         <title> RESTARUNT:MENU </title>
+        <h1>MENU</h1>
         <link rel="stylesheet" href="design.css">
     </head>
     <body>
@@ -44,62 +45,60 @@ res.html-menu
         </nav>
         <div class="food">
             <div class="item1">
-                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="C:\Users\acer\restarunt\image\biriyani.jpg" alt="food" width="100%" height="100%"></a>
-                <h1>ITEM: Chicken biriyani</h1>
-                <h1> PRICE:150</h1>
+                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="image/biriyani.jpg" alt="food" width="100%" height="100%"></a>
+                ITEM: Chicken biriyani
+                PRICE:150
             </div>
             <div class="item1">
-                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="C:\Users\acer\restarunt\image\chicken.jpg"  alt="food" width="100%" height="100%"></a>
-                <h1>ITEM:CHICKEN PEPPER CURRY</h1>
-                <h1>PRICE:210</h1>
+                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="image/chicken.jpg"  alt="food" width="100%" height="100%"></a>
+                CHICKEN PEPPER CURRY
+                PRICE:210
             </div>
             <div class="item1">
-                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="C:\Users\acer\restarunt\image\fry.jpg" alt="food" width="100%" height="100%"></a>
-                <h1>ITEM:CHICKEN FRY</h1>
-                <h1>PRICE:170</h1>
+                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="image/fry.jpg" alt="food" width="100%" height="100%"></a>
+                CHICKEN FRY
+                PRICE:170
             </div>
             <div class="item1">
-                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="C:\Users\acer\restarunt\image\rice.jpg" alt="food" width="100%" height="100%"></a>
-                <h1>ITEM:CHICKEN FRIED RICE</h1>
-                <h1>PRICE:150</h1>
+                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="image/rice.jpg" alt="food" width="100%" height="100%"></a>
+                CHICKEN FRIED RICE
+                PRICE:150
             </div>
             <div class="item1">
-                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="C:\Users\acer\restarunt\image\biriyani.jpg" alt="food" width="100%" height="100%"></a>
-                <h1>ITEM: Chicken biriyani</h1>
-                <h1> PRICE:150</h1>
+                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="image/biriyani.jpg" alt="food" width="100%" height="100%"></a>
+                Chicken biriyani
+                PRICE:150
             </div>
             <div class="item1">
-                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="C:\Users\acer\restarunt\image\fry.jpg" alt="food" width="100%" height="100%"></a>
-                <h1>ITEM:CHICKEN FRY</h1>
-                <h1>PRICE:170</h1>
+                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="image/fry.jpg" alt="food" width="100%" height="100%"></a>
+                CHICKEN FRY
+                PRICE:170
             </div>
             <div class="item1">
-                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="C:\Users\acer\restarunt\image\chicken.jpg"  alt="food" width="100%" height="100%"></a>
-                <h1>ITEM:CHICKEN PEPPER CURRY</h1>
-                <h1>PRICE:210</h1>
+                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="image/chicken.jpg"  alt="food" width="100%" height="100%"></a>
+                CHICKEN PEPPER CURRY
+                PRICE:210
             </div>
             <div class="item1">
-                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="C:\Users\acer\restarunt\image\fry.jpg" alt="food" width="100%" height="100%"></a>
-                <h1>ITEM:CHICKEN FRY</h1>
-                <h1>PRICE:170</h1>
+                <a href="https://www.zomato.com/" id="img" target="_blank"><img src="image/fry.jpg" alt="food" width="100%" height="100%"></a>
+                CHICKEN FRY
+                PRICE:170
             </div>
         </div>
         <footer><p>&copy;JEEVITH(26018300)@MANCHESTER UNITED LIMITED</p></footer>
     </body>
 </html>
- design.css-menu
- body{
+design.css-menu
+body{
     background-image: url('image/home.jpg');
     background-size:cover; 
     background-position:center;
-    background-repeat: no-repeat;
 }
 .nav{
     display: flex;
     position:fixed;
     gap: 50px;
     top:0% ;
-    z-index: 1;
     background-color: red;
     width: 100%;
     left: 0%;
@@ -115,21 +114,18 @@ res.html-menu
 }
 .food{
     display: flex;
-    margin: 50px;
-    gap: 50px;
-    justify-content: center;
+    flex-direction:row;
+    gap:10px;
     justify-content: space-around;
-    flex-wrap: wrap;
+    
 }
 .item1{
     display: flex;
     border: 1px solid red ;
     box-shadow:tomato;
     background-color: rgba(197, 194, 194, 0.748);
-    width:40%;
+    width:100px;
     flex-direction: column;
-    left: 0%;
-
 }
 .item1:hover{
     transform: scaleX(1.4);
@@ -149,10 +145,19 @@ footer {
     width: 100%;
     height: 100%;
 }
+h1{
+    display: flex;
+    margin: 6%;
+    color: yellow;
+    text-align: center;
+    justify-content: center;
+    top: 10%;
+}
 res1.html-home
 <html>
     <head>
         <title>RESTARUNT:HOME</title>
+        <h1>HOME</h1>
         <link rel="stylesheet" href="design1.css">
     </head>
     <body>
@@ -237,10 +242,19 @@ footer {
     color: yellow;
     text-align: center;
 }
+h1{
+    display: flex;
+    margin: 2%;
+    color: yellow;
+    text-align: center;
+    justify-content: center;
+    top: 10%;
+}
 res2.html-about us
 <html>
     <head>
         <title>RESTARUNT:ABOUT US</title>
+        <h1>ABOUT US</h1>
         <link rel="stylesheet" href="design2.css">
 
     </head>
@@ -341,10 +355,19 @@ footer {
 #b{
     border: 1px solid black;
 }
+h1{
+    display: flex;
+    margin: 1%;
+    color: yellow;
+    text-align: center;
+    justify-content: center;
+    top: 10%;
+}
 res3.html-contact us
 <html>
     <head>
         <title>RESTARUNT:CONTACT US</title>
+        <h1>FOR CONTACT</h1>
         <link rel="stylesheet" href="design3.css">
     </head>
     <body>
@@ -354,13 +377,23 @@ res3.html-contact us
             <a href="res2.html">ABOUT US</a>
             <a href="res3.html">CONTACT US</a>
         </nav>
-        <div class="t"><h1>YOU NEED APPOINTMENT TO CONTACT US</h1><BR>
-        FOR BOOKING DETAILS CONTACT 123456789 THEN COME TO US<br><br><br>
-    GLORY MAN UNITED</div>
+        <div class="t"><h1>ADDRESS:</h1><br>
+            <div id="t">
+                OLD TRAFFORD<br>
+                MANCHESTER<br>
+                LONDON<br>
+                ENGLAND
+            </div>
+                <h1>EMAIL:</h1>
+                <div id="t">
+                    MANUNITED@CHAMPIONS.COM
+                    123456789
+                </div>
+        </div>
     <footer><p>&copy;JEEVITH(26018300)@MANCHESTER UNITED LIMITED</p></footer>
     </body>
 </html>
-design3.css-contact us
+design3.css-about us
 body{
     background-image: url(image/home.jpg);
     background-size: cover;
@@ -385,10 +418,11 @@ body{
 }
 .t{
     display: flex;
-    flex-direction: column;
-    justify-content: center;
+    flex-direction: row;
+    width:fit-content;
     color: yellow;
-    text-align: center;
+    gap: 2px ;
+    margin-left: 25%;
 }
 footer {
     position: fixed;
@@ -400,17 +434,31 @@ footer {
     color: yellow;
     text-align: center;
 }
-```
+h1{
+    display: flex;
+    margin: 1%;
+    color: yellow;
+    text-align: center;
+    justify-content: center;
+    top: 10%;
+}
+#t{
+    padding-left: 10px;
+    padding-top: 40px;
+}
+``` 
 
 
 ## OUTPUT:
 menu:
-![alt text](<Screenshot (163).png>)
+![alt text](<Screenshot (167).png>)
 home:
-![alt text](<Screenshot (164).png>)
+![alt text](<Screenshot (168).png>)
 about us:
-![alt text](<Screenshot (165).png>)
+!![alt text](<Screenshot (169).png>)
 contact us:
-![alt text](<Screenshot (166).png>)
+![alt text](<Screenshot (170).png>)
+web server:
+![alt text](<Screenshot (171).png>)
 ## RESULT:
-The program for designing software company website using HTML and CSS is completed successfully.
+The program for designing restarunt website using HTML and CSS is completed successfully.

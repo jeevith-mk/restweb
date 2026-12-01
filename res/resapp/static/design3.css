@@ -1,0 +1,52 @@
+body{
+    background-image: url(image/home.jpg);
+    background-size: cover;
+}
+.a{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    position: fixed;
+    width: 100%;
+    background-color: red;
+    top:0%;
+    left: 0%;
+}
+.a a{
+    text-decoration: none;
+    color:yellow ;
+}
+.a a:hover{
+    cursor: default;
+    color: whitesmoke;
+}
+.t{
+    display: flex;
+    flex-direction: row;
+    width:fit-content;
+    color: yellow;
+    gap: 2px ;
+    margin-left: 25%;
+}
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: fit-content;
+    background-color: red;
+    color: yellow;
+    text-align: center;
+}
+h1{
+    display: flex;
+    margin: 1%;
+    color: yellow;
+    text-align: center;
+    justify-content: center;
+    top: 10%;
+}
+#t{
+    padding-left: 10px;
+    padding-top: 40px;
+}
